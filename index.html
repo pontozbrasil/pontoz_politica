@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050B18">
+<meta name="description" content="Política de Privacidade do PONTOZ, placar de jogos de tabuleiro e cartas para Android.">
+<title>Política de Privacidade · PONTOZ</title>
+<style>
+  :root {
+    --bg: #050B18;
+    --surface: #0A1530;
+    --surface-2: #0E1C3D;
+    --line: #1C2F5C;
+    --text: #E8EEFC;
+    --muted: #A9B8DA;
+    --cyan: #00F0FF;
+    --magenta: #FF1CF7;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(ellipse 60% 40% at 10% 0%, rgba(0, 240, 255, 0.12), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(255, 28, 247, 0.10), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 64px; }
+  header { text-align: center; padding: 24px 0 8px; }
+  .brand {
+    display: inline-block;
+    font-weight: 900;
+    font-style: italic;
+    font-size: 44px;
+    letter-spacing: 2px;
+    color: var(--cyan);
+    text-shadow: 0 0 18px rgba(0, 240, 255, 0.55), 3px 0 0 rgba(255, 28, 247, 0.65), -3px 0 0 rgba(28, 44, 192, 0.8);
+  }
+  .slogan { margin: 4px 0 0; color: var(--muted); font-size: 13px; letter-spacing: 4px; font-weight: 700; }
+  .bar { width: 120px; height: 4px; border-radius: 2px; margin: 18px auto 0; background: linear-gradient(90deg, var(--cyan), var(--magenta)); }
+  h1 { font-size: 28px; line-height: 1.25; margin: 28px 0 6px; text-align: center; }
+  .version { text-align: center; color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+  h2 {
+    font-size: 21px;
+    margin: 40px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--cyan);
+  }
+  h3 { font-size: 18px; margin: 26px 0 8px; color: var(--cyan); }
+  p, li { color: var(--text); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  li ul { margin-top: 4px; }
+  a { color: var(--cyan); text-underline-offset: 3px; }
+  a:hover { color: var(--magenta); }
+  strong { color: #FFFFFF; }
+  code {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: 0.86em;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1px 5px;
+    word-break: break-word;
+  }
+  .card {
+    background: linear-gradient(180deg, var(--surface), rgba(10, 21, 48, 0.75));
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin: 18px 0;
+    box-shadow: 0 0 0 1px rgba(0, 240, 255, 0.05), 0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+  .summary { border-color: rgba(0, 240, 255, 0.45); box-shadow: 0 0 24px rgba(0, 240, 255, 0.12); }
+  .summary ul { margin: 0; }
+  .table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; }
+  .table th, .table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  .table th { color: var(--cyan); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+  .table td:first-child { font-weight: 600; }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .brand { font-size: 36px; }
+    h1 { font-size: 24px; }
+    .table thead { display: none; }
+    .table, .table tbody, .table tr, .table td { display: block; width: 100%; }
+    .table tr { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; padding: 6px 4px; }
+    .table td { border: 0; padding: 4px 12px; }
+    .table td::before { content: attr(data-label); display: block; color: var(--cyan); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+  }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+  .placeholder { background: rgba(255, 28, 247, 0.16); border: 1px dashed var(--magenta); border-radius: 4px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand" aria-label="PONTOZ">PONTOZ</div>
+  <p class="slogan">PLAY. SCORE. REPEAT.</p>
+  <div class="bar" aria-hidden="true"></div>
+</header>
+
+<main>
+<h1>Política de Privacidade</h1>
+<p class="version"><strong>Versão 1.0, de 2 de dezembro de 2026.</strong> Vale para o aplicativo PONTOZ para Android (pacote <code>app.pontoz</code>), versão 1.0.0 e seguintes, até que uma nova versão desta política seja publicada.</p>
+
+<section class="card summary" aria-labelledby="s1">
+<h2 id="s1" style="margin-top:4px">1. Resumo</h2>
+<ul>
+  <li>O PONTOZ não tem conta, login nem cadastro.</li>
+  <li>Tudo o que você registra (jogadores, partidas, pontos, fotos, campeonatos, configurações) fica salvo <strong>somente no seu aparelho</strong>.</li>
+  <li>O app não tem anúncios, não usa ferramentas de análise de uso (analytics) nem de relatório de erros, e não envia seus dados para nós. Nós não temos um servidor que receba os seus dados.</li>
+  <li>Dados só saem do aparelho quando <strong>você</strong> usa uma função que serve para isso: compartilhar um resultado, exportar um backup ou jogar uma partida no PONTOZ LIVE com outras pessoas.</li>
+  <li>Você pode apagar tudo a qualquer momento pelo próprio app ou desinstalando-o.</li>
+</ul>
+</section>
+
+<h2 id="s2">2. Quem é o responsável</h2>
+<p>O PONTOZ é desenvolvido e publicado por <strong>Emanuel Pereira Meireles</strong>, que atua como controlador nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, "LGPD").</p>
+<p>Contato para qualquer assunto de privacidade, inclusive pedidos de titular: <strong>pontoz.brasil@gmail.com</strong>.</p>
+<p>Como o app não envia dados para nós, na prática nós não guardamos nenhuma informação pessoal sua. Esta política explica o que o app faz no seu aparelho e quando, por sua ação, algum dado é enviado a outras pessoas ou serviços.</p>
+
+<h2 id="s3">3. O que fica guardado no seu aparelho</h2>
+<p>O PONTOZ guarda, num banco de dados local (SQLite) e na pasta privada do app:</p>
+<table class="table">
+  <thead><tr><th>Dado</th><th>Exemplos</th><th>Para quê</th></tr></thead>
+  <tbody>
+    <tr><td data-label="Dado">Perfis de jogadores</td><td data-label="Exemplos">nome, apelido, cor, avatar (iniciais, ícone ou foto)</td><td data-label="Para quê">identificar quem jogou</td></tr>
+    <tr><td data-label="Dado">Partidas</td><td data-label="Exemplos">jogo, jogadores, pontos de cada rodada, vencedor, data, duração, nome e anotações da partida, histórico de correções</td><td data-label="Para quê">placar, histórico e estatísticas</td></tr>
+    <tr><td data-label="Dado">Organização</td><td data-label="Exemplos">grupos, sessões de jogos, campeonatos, desafios, conquistas, favoritos, jogos personalizados</td><td data-label="Para quê">as funções de competição e organização</td></tr>
+    <tr><td data-label="Dado">Fotos que você escolhe</td><td data-label="Exemplos">foto da mesa, do jogador, da caixa do jogo</td><td data-label="Para quê">anexar imagens; são copiadas para a pasta do app e reduzidas para economizar espaço</td></tr>
+    <tr><td data-label="Dado">Configurações</td><td data-label="Exemplos">tema, sons, vibração, narrador, regra de limpeza automática, seu nome e o nome do aparelho no PONTOZ LIVE</td><td data-label="Para quê">personalizar o app</td></tr>
+    <tr><td data-label="Dado">Identificador do aparelho</td><td data-label="Exemplos">código aleatório criado na instalação</td><td data-label="Para quê">reconhecer este aparelho numa partida do PONTOZ LIVE (não é o IMEI nem o ID de publicidade)</td></tr>
+    <tr><td data-label="Dado">Servidor online (se você configurar)</td><td data-label="Exemplos">endereço e chave pública do servidor que você informou</td><td data-label="Para quê">usar o modo online do PONTOZ LIVE</td></tr>
+  </tbody>
+</table>
+<p>Esses dados ficam na área privada do app, protegida pelo Android contra outros apps. O PONTOZ não aplica uma criptografia própria a esse banco.</p>
+<p><strong>Cópia de segurança do Android.</strong> Se o backup do Android estiver ligado no seu aparelho, o próprio sistema pode incluir os dados do PONTOZ na cópia de segurança da sua Conta do Google, conforme as regras do Google. Nós não temos acesso a essa cópia. Você controla isso nas configurações de backup do Android.</p>
+
+<h2 id="s4">4. O que nós não fazemos</h2>
+<ul>
+  <li>Não pedimos nome real, e-mail, telefone, CPF, data de nascimento ou endereço.</li>
+  <li>Não lemos sua localização. A permissão de localização existe só em Android 12 ou mais antigo, porque o sistema a exige para procurar aparelhos por Bluetooth e Wi-Fi no PONTOZ LIVE (veja a seção 6).</li>
+  <li>Não gravamos áudio. O microfone está bloqueado no app.</li>
+  <li>Não exibimos anúncios, não usamos o ID de publicidade e não vendemos dados.</li>
+  <li>Não usamos ferramentas de terceiros de analytics, rastreamento ou relatório de falhas.</li>
+</ul>
+<p>O Google Play e o Android podem coletar informações por conta própria (por exemplo, dados de instalação e, se você permitir no aparelho, relatórios de falhas compartilhados com o Google). Isso segue a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e não passa por nós. Pelo Play Console, nós vemos apenas estatísticas agregadas fornecidas pelo Google.</p>
+
+<h2 id="s5">5. Quando dados saem do seu aparelho</h2>
+
+<h3>5.1 Compartilhar resultado e exportar backup</h3>
+<p>Quando você toca em compartilhar um resultado, o app gera uma imagem do placar e abre a janela de compartilhamento do Android. Quando você exporta um backup ou partidas, o app gera um arquivo JSON (sem as fotos) e abre a mesma janela. <strong>Você</strong> escolhe o destino (WhatsApp, Drive, e-mail, pasta do aparelho etc.), e o que acontece depois segue as regras desse destino. O arquivo de backup não é criptografado: guarde-o em lugar seguro.</p>
+
+<h3>5.2 PONTOZ LIVE por perto (sem internet)</h3>
+<p>O modo "por perto" conecta celulares próximos diretamente, por Bluetooth e Wi-Fi, usando o Google Nearby Connections, um recurso do Google Play Services. A conexão entre os aparelhos é criptografada e não passa por servidores nossos.</p>
+<ul>
+  <li><strong>Partida pública:</strong> enquanto está aberta, o celular do anfitrião anuncia aos celulares próximos que estão com o PONTOZ aberto o código da partida, o nome do anfitrião e o nome do jogo (encurtados). <strong>Partida privada:</strong> só o código é anunciado, e os nomes não aparecem na lista.</li>
+  <li><strong>Para entrar:</strong> o celular de quem entra envia ao anfitrião o nome que a pessoa usa no app, o nome do aparelho (se ela tiver preenchido) e o identificador aleatório do aparelho.</li>
+  <li><strong>Aprovação:</strong> por padrão, o anfitrião aceita ou recusa cada pessoa. O anfitrião pode desligar essa opção; nesse caso, quem tiver o código entra direto. O anfitrião também pode remover ou bloquear participantes.</li>
+  <li><strong>O que os participantes recebem:</strong> os dados da partida em andamento, ou seja, nome e anotações da partida, nomes e cores dos jogadores, pontos, rodadas e o registro de quem fez cada ação. <strong>As fotos não são enviadas.</strong></li>
+  <li>A partida fica salva apenas no aparelho do anfitrião. Os convidados veem uma cópia durante a partida, que não entra no histórico deles.</li>
+</ul>
+
+<h3>5.3 PONTOZ LIVE online (só se você configurar um servidor)</h3>
+<p>O modo online só funciona depois que alguém informa, em <em>Mais → PONTOZ LIVE → Servidor online</em>, o endereço e a chave pública de um servidor Supabase criado por essa própria pessoa ou pelo grupo dela. <strong>O PONTOZ não vem com servidor online e nós não operamos esse servidor.</strong></p>
+<p>Quando você usa o modo online:</p>
+<ul>
+  <li>O app faz um login anônimo nesse servidor (sem e-mail nem senha). O servidor cria um identificador técnico para o aparelho, e a sessão desse login fica guardada num arquivo separado no seu aparelho.</li>
+  <li>Os mesmos dados do modo por perto (seção 5.2) passam pelo servidor para chegar aos outros participantes: nome, nome do aparelho, identificador aleatório, dados da partida e, nas partidas públicas, o nome do anfitrião e do jogo na lista de partidas abertas.</li>
+  <li>A conexão usa HTTPS/WSS (criptografada). O servidor, como qualquer serviço de internet, também recebe o endereço IP do aparelho.</li>
+  <li>Pelo script de instalação do PONTOZ LIVE, o servidor apaga as mensagens em até 6 horas e as sessões em até 48 horas ou quando a partida termina.</li>
+  <li>Quem controla o servidor é a pessoa que o criou, que responde por ele. Os dados ficam na infraestrutura da Supabase, sujeita à <a href="https://supabase.com/privacy">política de privacidade da Supabase</a>. Para remover dados antes do prazo, fale com quem administra o servidor.</li>
+</ul>
+
+<h3>5.4 Links para sites externos</h3>
+<p>Algumas telas (fontes das regras, dados do catálogo e, no futuro, links para comprar jogos) abrem sites externos no navegador, como BoardGameGeek, Ludopedia, sites de editoras e lojas. O PONTOZ não envia seus dados a esses sites. Ao abrir um link, o site recebe as informações que qualquer navegador envia (como endereço IP e tipo de aparelho) e passa a valer a política de privacidade dele.</p>
+<p>Se o app passar a ter <strong>links de afiliado</strong>, a loja de destino pode saber que você chegou pelo PONTOZ e pagar uma comissão ao responsável pelo app se você comprar. Nós não recebemos seus dados de compra, só relatórios gerais do programa de afiliados.</p>
+
+<h3>5.5 Compras no app (futuro)</h3>
+<p>A versão 1.0.0 não tem compras. Se no futuro houver compras dentro do app, elas serão feitas pelo sistema de pagamentos do Google Play. O pagamento é tratado pelo Google; o app recebe apenas a confirmação da compra necessária para liberar o recurso comprado. Nós não recebemos dados do seu cartão.</p>
+
+<h2 id="s6">6. Permissões do Android e por que são usadas</h2>
+<table class="table">
+  <thead><tr><th>Permissão</th><th>Para quê</th><th>Quando</th></tr></thead>
+  <tbody>
+    <tr><td data-label="Permissão">Câmera (<code>CAMERA</code>)</td><td data-label="Para quê">tirar foto da mesa, de jogadores ou da caixa do jogo; ler o QR Code de entrada no PONTOZ LIVE</td><td data-label="Quando">só quando você usa essas funções; o Android pede sua autorização</td></tr>
+    <tr><td data-label="Permissão">Bluetooth e dispositivos por perto (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_ADVERTISE</code>, <code>BLUETOOTH_CONNECT</code>, <code>NEARBY_WIFI_DEVICES</code>)</td><td data-label="Para quê">encontrar e conectar os celulares do PONTOZ LIVE por perto. Declaradas como "não usadas para localização"</td><td data-label="Quando">só no PONTOZ LIVE por perto; o Android pede sua autorização</td></tr>
+    <tr><td data-label="Permissão">Localização aproximada e precisa (<code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code>)</td><td data-label="Para quê">exigidas pelo Android 12 ou mais antigo para procurar aparelhos por Bluetooth e Wi-Fi. O PONTOZ não lê a sua localização</td><td data-label="Quando">só em Android 12 ou mais antigo, ao usar o PONTOZ LIVE por perto</td></tr>
+    <tr><td data-label="Permissão">Bluetooth antigo (<code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>)</td><td data-label="Para quê">o mesmo que acima, em Android 11 ou mais antigo</td><td data-label="Quando">Android 11 ou mais antigo</td></tr>
+    <tr><td data-label="Permissão">Rede local (<code>ACCESS_LOCAL_NETWORK</code>)</td><td data-label="Para quê">conexão direta entre os celulares na rede local, nas versões mais novas do Android</td><td data-label="Quando">PONTOZ LIVE por perto</td></tr>
+    <tr><td data-label="Permissão">Wi-Fi (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>)</td><td data-label="Para quê">o Nearby Connections usa o Wi-Fi para ligar os celulares</td><td data-label="Quando">PONTOZ LIVE por perto</td></tr>
+    <tr><td data-label="Permissão">Internet e estado da rede (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td data-label="Para quê">modo online do PONTOZ LIVE e abertura de links externos</td><td data-label="Quando">só nessas funções</td></tr>
+    <tr><td data-label="Permissão">Áudio (<code>MODIFY_AUDIO_SETTINGS</code>)</td><td data-label="Para quê">tocar os sons das ferramentas (buzzer, dados, roleta, cronômetro). Não grava áudio</td><td data-label="Quando">ao usar as ferramentas com som ligado</td></tr>
+    <tr><td data-label="Permissão">Vibração (<code>VIBRATE</code>)</td><td data-label="Para quê">resposta tátil nos toques, se ligada nas configurações</td><td data-label="Quando">durante o uso</td></tr>
+    <tr><td data-label="Permissão">Manter a tela ligada (<code>WAKE_LOCK</code>)</td><td data-label="Para quê">evitar que a tela apague durante a partida, no modo TV e no cronômetro</td><td data-label="Quando">durante o uso</td></tr>
+  </tbody>
+</table>
+<p>Fotos da galeria são escolhidas pelo seletor de fotos do Android: o app recebe só a imagem que você escolher, sem acesso ao resto da galeria. Se você negar uma permissão, apenas a função que depende dela deixa de funcionar.</p>
+
+<h2 id="s7">7. Crianças e adolescentes</h2>
+<p>O PONTOZ é um placar para jogos de mesa e pode ser usado em família. Ele não é direcionado a crianças, não pede idade nem dados de identificação e não envia dados para nós. Os perfis de jogadores podem ter o nome ou apelido de uma criança, mas ficam só no aparelho de quem os criou. Recomendamos que um adulto responsável cadastre os perfis de crianças, prefira apelidos e decida se elas participam de partidas do PONTOZ LIVE com outras pessoas. Se você acredita que dados de uma criança foram tratados de forma inadequada, escreva para <span>pontoz.brasil@gmail.com</span>.</p>
+
+<h2 id="s8">8. Por quanto tempo os dados ficam e como apagar</h2>
+<ul>
+  <li><strong>No seu aparelho:</strong> até você apagar. Você pode:
+    <ul>
+      <li>excluir jogadores, partidas, fotos e outros itens um a um;</li>
+      <li>ligar a limpeza automática de partidas antigas em <em>Mais → Dados e retenção</em>;</li>
+      <li>usar <em>Mais → Dados e retenção → Apagar todos os dados</em>, que remove jogadores, partidas, fotos e configurações (com duas confirmações e opção de exportar antes);</li>
+      <li>desinstalar o app, o que remove todos os dados dele do aparelho. <em>Configurações do Android → Apps → PONTOZ → Armazenamento → Limpar armazenamento</em> tem o mesmo efeito sem desinstalar.</li>
+    </ul>
+  </li>
+  <li><strong>Sessão do login anônimo do modo online:</strong> fica num arquivo separado que "Apagar todos os dados" não remove. Ela some ao desinstalar o app ou ao limpar o armazenamento dele.</li>
+  <li><strong>Arquivos que você exportou ou compartilhou:</strong> ficam onde você os salvou ou enviou; apague-os lá.</li>
+  <li><strong>No servidor online:</strong> apagados automaticamente em até 6 horas (mensagens) e 48 horas (sessões), ou antes, por quem administra o servidor.</li>
+  <li><strong>Na cópia de segurança do Android:</strong> segue as regras do backup da sua Conta do Google.</li>
+</ul>
+
+<h2 id="s9">9. Seus direitos (LGPD)</h2>
+<p>A LGPD garante a você, entre outros, os direitos de confirmar se seus dados são tratados, acessar, corrigir, eliminar e levar seus dados para outro serviço (portabilidade), além de obter informações sobre compartilhamento e revogar consentimento (art. 18).</p>
+<p>No PONTOZ você exerce esses direitos diretamente no app, porque os dados estão com você: ver e corrigir (editando perfis e partidas), apagar (seção 8) e levar para outro aparelho ou serviço (exportação em JSON em <em>Dados e retenção</em>). Como não recebemos seus dados, não temos como consultá-los ou apagá-los por você; mas responderemos a qualquer dúvida ou pedido enviado para <strong>pontoz.brasil@gmail.com</strong>. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd">gov.br/anpd</a>.</p>
+<p>O tratamento descrito aqui acontece para executar as funções que você pede no app (LGPD, art. 7º, V) e, no PONTOZ LIVE, por sua escolha de participar de uma partida com outras pessoas.</p>
+
+<h2 id="s10">10. Mudanças nesta política</h2>
+<p>Se o app mudar a forma como trata dados (por exemplo, ao incluir compras, links de afiliado ou um servidor próprio), esta política será atualizada antes da versão que trouxer a mudança, com nova data e número de versão no topo. Mudanças importantes também serão avisadas nas notas da versão na Google Play.</p>
+
+<h2 id="s11">11. Contato</h2>
+<div class="card">
+  <p style="margin:0"><strong>Emanuel Pereira Meireles</strong><br>E-mail: <span>pontoz.brasil@gmail.com</span></p>
+</div>
+</main>
+
+<footer>
+  Última atualização: 2 de dezembro de 2026 · PONTOZ · PLAY. SCORE. REPEAT.
+</footer>
+
+</div>
+</body>
+</html>
